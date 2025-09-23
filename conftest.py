@@ -23,5 +23,4 @@ def courier(courier_manager):
 def courier_for_deletion(courier_manager):
     """Фикстура для тестов удаления курьера"""
     courier_info = courier_manager.full_courier_lifecycle()
-    yield courier_info
-    # Удаление выполняется в тесте
+    return courier_info
